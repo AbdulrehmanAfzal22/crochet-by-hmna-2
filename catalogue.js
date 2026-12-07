@@ -1,0 +1,33 @@
+const products = [
+  { id: 'butterfly-bag', name: 'Pink Butterfly Bag', category: 'Bags', featured: true },
+  { id: 'starfish-bag', name: 'Starfish Market Bag', category: 'Bags' },
+  { id: 'floral-cardigan', name: 'Burgundy Floral Cardigan', category: 'Wearables' },
+  { id: 'frog-phone-charm', name: 'Little Frog Phone Charm', category: 'Accessories' },
+  { id: 'red-tulips', name: 'Red Crochet Tulips', category: 'Flowers', featured: true },
+  { id: 'mixed-bouquet', name: 'Mixed Crochet Bouquet', category: 'Flowers', featured: true },
+  { id: 'sunflower-bee', name: 'Sunflower and Bee', category: 'Flowers' },
+  { id: 'monochrome-heart', name: 'Black and White Ruffle Heart', category: 'Keepsakes' },
+  { id: 'wrapped-sunflower', name: 'Wrapped Sunflower', category: 'Flowers' },
+  { id: 'lilac-hair-bow', name: 'Lilac and Cream Hair Bow', category: 'Accessories', featured: true },
+  { id: 'bunny-doll', name: 'Bunny with a Pink Crossbody Bag', category: 'Keepsakes', featured: true },
+  { id: 'panda-glasses-cover', name: 'Panda Glasses Cover', category: 'Accessories', featured: true, detail: 'panda-glasses-detail' },
+  { id: 'yellow-lily', name: 'Yellow Crochet Lily', category: 'Flowers' },
+  { id: 'blue-flower-bag', name: 'Blue Flower Shoulder Bag', category: 'Bags' },
+  { id: 'strawberry-keychain', name: 'Strawberry Character Keychain', category: 'Accessories' },
+  { id: 'pink-bow-bag', name: 'Pink Bow Shoulder Bag', category: 'Bags' },
+  { id: 'lilac-cuffs', name: 'Lilac Crochet Cuffs', category: 'Wearables' },
+  { id: 'red-web-top', name: 'Red Web Crochet Top', category: 'Wearables' },
+];
+
+const instagramItems = [
+  ['reel', 'DTArsXSCCkc', 'butterfly-bag'],
+  ['reel', 'DXMGxpLiNtx', 'mixed-bouquet'],
+  ['reel', 'DgFa_Kgop5y', 'bunny-doll'],
+  ['p', 'DfesItdmcpt', 'lilac-hair-bow'],
+  ['reel', 'DfcA5Lso7OM', 'pink-bow-bag'],
+  ['reel', 'DfZLEsSIfQj', 'panda-glasses-cover'],
+  ['p', 'Dd8MxfWmTPw', 'red-tulips'],
+  ['reel', 'DcarkP1Ij_Q', 'blue-flower-bag'],
+  ['p', 'DbpZjiFiMGu', 'floral-cardigan'],
+  ['reel', 'DbiJODIo3RS', 'sunflower-bee'],
+];
